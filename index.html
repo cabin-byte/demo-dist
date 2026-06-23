@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>情绪储存罐罐 Demo</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="workspace">
+        <aside class="left-rail" aria-label="页面导航">
+          <div class="brand">
+            <div class="brand-mark">💗</div>
+            <div>
+              <strong>情绪储存罐罐</strong>
+              <span>MVP Demo</span>
+            </div>
+          </div>
+          <nav class="flow-nav" id="flowNav"></nav>
+          <div class="rail-panel">
+            <span>核心闭环</span>
+            <strong>写心情 → 开放捕捞 → 回应 → 沉淀</strong>
+          </div>
+        </aside>
+
+        <section class="phone-stage" aria-label="移动端 Demo">
+          <div class="phone">
+            <div class="status-bar">
+              <span>20:26</span>
+              <span>5G 88%</span>
+            </div>
+            <div class="screen" id="screen"></div>
+          </div>
+        </section>
+
+        <aside class="inspector" aria-label="业务状态">
+          <div class="inspector-section">
+            <h2>当前状态</h2>
+            <div class="state-grid" id="stateGrid"></div>
+          </div>
+          <div class="inspector-section">
+            <h2>埋点回放</h2>
+            <div class="event-list" id="eventList"></div>
+          </div>
+          <div class="inspector-section">
+            <h2>验收覆盖</h2>
+            <div class="check-list">
+              <span>emoji 主视觉</span>
+              <span>写入与隐私</span>
+              <span>捕捞 3 条卡</span>
+              <span>低质开场提示</span>
+              <span>日记详情沉淀</span>
+            </div>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
